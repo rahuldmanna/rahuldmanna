@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="mailto:rahuldmanna2425@gmail.com"><img src="https://img.shields.io/badge/Email-rahuldmanna2425@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="[https://www.linkedin.com/in/rahul-dev-manna/]"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="[https://rahuldevmanna.vercel.app/]"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/rahul-dev-manna/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://rahuldevmanna.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   
 
 ---
@@ -59,4 +59,4 @@ B.Tech in Computer Science & Engineering, SRM Institute of Science and Technolog
 
 ## 📫 Reach me
 
-Hiring for an SDE / backend / full-stack role? The fastest way to reach me is **[rahuldmanna2425@gmail.com](mailto:rahuldmanna2425@gmail.com)** or [LinkedIn]([https://www.linkedin.com/in/rahul-dev-manna/]). I reply within a day.
+Hiring for an SDE / backend / full-stack role? The fastest way to reach me is **[rahuldmanna2425@gmail.com](mailto:rahuldmanna2425@gmail.com)** or [LinkedIn](https://www.linkedin.com/in/rahul-dev-manna/). I reply within a day.
